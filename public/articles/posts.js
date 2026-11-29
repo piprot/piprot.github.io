@@ -1,5 +1,32 @@
-/* 自动生成：文章清单。请勿手改，build_articles.py 会维护 */
 window.POSTS = [
+  {
+    "title": "学 AI 最快的路，是从一个真实任务开始，而不是从教程开始",
+    "date": "2026-12-22",
+    "slug": "ai-from-real-task",
+    "url": "posts/2026-12-22-ai-from-real-task.html",
+    "summary": "收藏了十份教程还是不会用 AI，因为教程替你安排好了例子。倒过来：先挑一件这周本来就要做的活，让 AI 进去，用「目标、上下文、格式、示例」四件套把提示词写清楚。"
+  },
+  {
+    "title": "决策卡住，不是信息不够，是没把宽度、深度、高度摆上桌",
+    "date": "2026-12-15",
+    "slug": "decision-three-dimensions",
+    "url": "posts/2026-12-15-decision-three-dimensions.html",
+    "summary": "拍脑袋不可怕，可怕的是大决策也拍脑袋。把决策拆成宽度（收益成本清单）、深度（定量到哪一层）、高度（机会成本和时间窗口），投入才和风险匹配得上。"
+  },
+  {
+    "title": "说了不等于听懂了：给请求装一个反馈闭环",
+    "date": "2026-12-08",
+    "slug": "request-feedback-loop",
+    "url": "posts/2026-12-08-request-feedback-loop.html",
+    "summary": "布置下去的任务总跑偏，多半不是对方不配合，而是沟通停在「我说完了」。请求要落到具体动作和时间，再用四步反馈法确认对方真的接住了。"
+  },
+  {
+    "title": "你说的不是感受，是穿了感受外衣的评判",
+    "date": "2026-12-01",
+    "slug": "feeling-not-judgment",
+    "url": "posts/2026-12-01-feeling-not-judgment.html",
+    "summary": "「我觉得你不在乎」听起来是感受，其实是评判。很多冲突不是因为事情本身，而是把想法当感受说了出去。文章给三个当场能用的检查动作，把指责换成表达。"
+  },
   {
     "title": "一个人做内容，先修一条流水线",
     "date": "2026-11-08",
