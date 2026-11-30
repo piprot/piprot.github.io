@@ -3,6 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* 旧路由智能回跳：SPA 时代的目录式路径映射到最近的在线静态页；其余路径保留品牌 404。
+   目录清单见 package.json build 白名单——新增在线目录后在此补映射即可。 */
+(function(){
+  try{
+    var p=location.pathname.replace(/\/+$/,'')||'/';
+    if(/\.[a-z0-9]+$/i.test(p))return;
+    var map=[
+      [/^\/workshops?$/,'/leadership/workshop/'],
+      [/^\/camp$/,'/leadership/workshop/'],
+      [/^\/hot(\/.*)?$/,'/methods/'],
+      [/^\/chaibuddy$/,'/methods/'],
+      [/^\/(skills|skill-fusion|learning-path|coai|hd-gallery)$/,'/digital/']
+    ];
+    for(var i=0;i<map.length;i++){
+      if(map[i][0].test(p)){location.replace(map[i][1]);return;}
+    }
+  }catch(e){}
+})();
+</script>
 <title>页面不存在 ｜ 云月峻岭 · 杜淳滢 Jessie</title>
 <meta name="description" content="没有找到这一页。可以回首页，或从服务与做法、文章归档继续。">
 <meta property="og:type" content="website">
