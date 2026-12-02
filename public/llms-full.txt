@@ -11,28 +11,28 @@
 - 英文版 /en/ 起，路径结构与中文一致
 
 ## 全部文章（中文）
-- [对方访谈复盘](https://piprot.github.io/articles/posts/2026-10-09-interview-review.html) · 2026-10-09 · 案例复盘
-- [汇报从结论讲起](https://piprot.github.io/articles/posts/2026-10-13-conclusion-first.html) · 2026-10-13 · 沟通表达
-- [自由职业先写清交付](https://piprot.github.io/articles/posts/2026-10-16-freelance-first.html) · 2026-10-16 · 职业转型
-- [生命之花看时间去向](https://piprot.github.io/articles/posts/2026-10-20-life-flower.html) · 2026-10-20 · 个人管理
-- [一个问题拆四层](https://piprot.github.io/articles/posts/2026-10-23-four-layer-thinking.html) · 2026-10-23 · 拆解方法
-- [带团队要给授权](https://piprot.github.io/articles/posts/2026-10-27-leadership-authorize.html) · 2026-10-27 · 带团队
-- [数字化先画节点](https://piprot.github.io/articles/posts/2026-10-30-digital-process.html) · 2026-10-30 · 组织效率
-- [需求不等于预算](https://piprot.github.io/articles/posts/2026-11-03-demand-vs-budget.html) · 2026-11-03 · 业务推进
-- [简历回音不在措辞](https://piprot.github.io/articles/posts/2026-11-06-resume-signal.html) · 2026-11-06 · 职业路径
-- [内容先修流水线](https://piprot.github.io/articles/posts/2026-11-08-content-pipeline.html) · 2026-11-08 · 方法框架
+- [对方访谈复盘](https://yunyuejunling.com/articles/posts/2026-10-09-interview-review.html) · 2026-10-09 · 案例复盘
+- [汇报从结论讲起](https://yunyuejunling.com/articles/posts/2026-10-13-conclusion-first.html) · 2026-10-13 · 沟通表达
+- [自由职业先写清交付](https://yunyuejunling.com/articles/posts/2026-10-16-freelance-first.html) · 2026-10-16 · 职业转型
+- [生命之花看时间去向](https://yunyuejunling.com/articles/posts/2026-10-20-life-flower.html) · 2026-10-20 · 个人管理
+- [一个问题拆四层](https://yunyuejunling.com/articles/posts/2026-10-23-four-layer-thinking.html) · 2026-10-23 · 拆解方法
+- [带团队要给授权](https://yunyuejunling.com/articles/posts/2026-10-27-leadership-authorize.html) · 2026-10-27 · 带团队
+- [数字化先画节点](https://yunyuejunling.com/articles/posts/2026-10-30-digital-process.html) · 2026-10-30 · 组织效率
+- [需求不等于预算](https://yunyuejunling.com/articles/posts/2026-11-03-demand-vs-budget.html) · 2026-11-03 · 业务推进
+- [简历回音不在措辞](https://yunyuejunling.com/articles/posts/2026-11-06-resume-signal.html) · 2026-11-06 · 职业路径
+- [内容先修流水线](https://yunyuejunling.com/articles/posts/2026-11-08-content-pipeline.html) · 2026-11-08 · 方法框架
 
 ## All articles (English)
-- [From "I thought" to "I verified": a interview review](https://piprot.github.io/en/articles/posts/2026-10-09-interview-review.html) · 2026-10-09 · Case review
-- [Lead with the conclusion, not the process](https://piprot.github.io/en/articles/posts/2026-10-13-conclusion-first.html) · 2026-10-13 · Communication
-- [Freelancing starts with defining what one person can deliver](https://piprot.github.io/en/articles/posts/2026-10-16-freelance-first.html) · 2026-10-16 · Career change
-- [The life flower is not a scoring game](https://piprot.github.io/en/articles/posts/2026-10-20-life-flower.html) · 2026-10-20 · Personal management
-- [One question, four layers of thinking](https://piprot.github.io/en/articles/posts/2026-10-23-four-layer-thinking.html) · 2026-10-23 · Method
-- [A team stalls when you give answers instead of authority](https://piprot.github.io/en/articles/posts/2026-10-27-leadership-authorize.html) · 2026-10-27 · Leading teams
-- [Digitalization starts by mapping who does what, when](https://piprot.github.io/en/articles/posts/2026-10-30-digital-process.html) · 2026-10-30 · Org efficiency
-- [The costliest mistake: treating need as budget](https://piprot.github.io/en/articles/posts/2026-11-03-demand-vs-budget.html) · 2026-11-03 · Business growth
-- [If your resume gets no replies, wording is rarely the problem](https://piprot.github.io/en/articles/posts/2026-11-06-resume-signal.html) · 2026-11-06 · Career path
-- [Solo content starts with a repeatable pipeline](https://piprot.github.io/en/articles/posts/2026-11-08-content-pipeline.html) · 2026-11-08 · Framework
+- [From "I thought" to "I verified": a interview review](https://yunyuejunling.com/en/articles/posts/2026-10-09-interview-review.html) · 2026-10-09 · Case review
+- [Lead with the conclusion, not the process](https://yunyuejunling.com/en/articles/posts/2026-10-13-conclusion-first.html) · 2026-10-13 · Communication
+- [Freelancing starts with defining what one person can deliver](https://yunyuejunling.com/en/articles/posts/2026-10-16-freelance-first.html) · 2026-10-16 · Career change
+- [The life flower is not a scoring game](https://yunyuejunling.com/en/articles/posts/2026-10-20-life-flower.html) · 2026-10-20 · Personal management
+- [One question, four layers of thinking](https://yunyuejunling.com/en/articles/posts/2026-10-23-four-layer-thinking.html) · 2026-10-23 · Method
+- [A team stalls when you give answers instead of authority](https://yunyuejunling.com/en/articles/posts/2026-10-27-leadership-authorize.html) · 2026-10-27 · Leading teams
+- [Digitalization starts by mapping who does what, when](https://yunyuejunling.com/en/articles/posts/2026-10-30-digital-process.html) · 2026-10-30 · Org efficiency
+- [The costliest mistake: treating need as budget](https://yunyuejunling.com/en/articles/posts/2026-11-03-demand-vs-budget.html) · 2026-11-03 · Business growth
+- [If your resume gets no replies, wording is rarely the problem](https://yunyuejunling.com/en/articles/posts/2026-11-06-resume-signal.html) · 2026-11-06 · Career path
+- [Solo content starts with a repeatable pipeline](https://yunyuejunling.com/en/articles/posts/2026-11-08-content-pipeline.html) · 2026-11-08 · Framework
 
 ## 联系方式
 微信 yunlinyue · 公众号「大红帮帮您」· 欢迎来信交流。

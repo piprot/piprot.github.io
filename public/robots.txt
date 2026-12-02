@@ -23,4 +23,4 @@ Allow: /
 User-agent: PetalBot
 Allow: /
 
-Sitemap: https://piprot.github.io/sitemap.xml
+Sitemap: https://yunyuejunling.com/sitemap.xml
