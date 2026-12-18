@@ -170,19 +170,6 @@
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yunyuejunling.com/cases/"/>
   </url>
   <url>
-    <loc>https://yunyuejunling.com/chaiAI/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yunyuejunling.com/chaiAI/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://yunyuejunling.com/en/chaiAI/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunyuejunling.com/chaiAI/"/>
-  </url>
-  <url>
-    <loc>https://yunyuejunling.com/en/chaiAI/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://yunyuejunling.com/en/chaiAI/"/>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yunyuejunling.com/chaiAI/"/>
-  </url>
-  <url>
     <loc>https://yunyuejunling.com/contact/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yunyuejunling.com/contact/"/>
@@ -414,5 +401,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yunyuejunling.com/en/articles/posts/2026-12-22-ai-from-real-task.html"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yunyuejunling.com/articles/posts/2026-12-22-ai-from-real-task.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yunyuejunling.com/articles/posts/2026-12-22-ai-from-real-task.html"/>
+  </url>
+  <url>
+    <loc>https://yunyuejunling.com/en/who/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yunyuejunling.com/en/who/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://yunyuejunling.com/who/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yunyuejunling.com/who/"/>
   </url>
 </urlset>
