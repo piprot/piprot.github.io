@@ -1,5 +1,12 @@
 window.POSTS = [
   {
+    "title": "空降接手一个团队，前 30 天最该做的不是改结构",
+    "date": "2026-12-19",
+    "slug": "team-takeover-first-30-days",
+    "url": "posts/2026-12-19-team-takeover-first-30-days.html",
+    "summary": "空降接手团队最容易做错的是急着改结构。参考顺序：先用两三周把人和信息摸清，再动流程，最后碰结构。三件能直接照做的动作，来自 15 年+ 人力资源与 12 年+ 销售管理的一线记录。"
+  },
+  {
     "title": "学 AI 最快的路，是从一个真实任务开始，而不是从教程开始",
     "date": "2026-12-22",
     "slug": "ai-from-real-task",
